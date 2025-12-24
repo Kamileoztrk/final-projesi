@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lawify - Bootstrap</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- ÖZEL CSS -->
+    <style>
+        body {
+            background-color: #f3f6f7;
+        }
+
+        /* HEADER / HERO */
+        header.hero {
+            min-height: 90vh;
+            background: linear-gradient(rgba(0, 0, 0, 0.65),
+                    rgba(0, 0, 0, 0.65)),
+                url("assets/img/law-bg.jpg");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            color: rgb(241, 243, 245);
+            display: flex;
+            align-items: center;
+        }
+
+        .services-bg {
+            background-color: #f5f1ec;
+        }
+
+        .contact-bg {
+            background-color: #1f2933;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white py-3 shadow-sm fixed-top">
+        <div class="container">
+            
+
+
+            <!-- Logo -->
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <img src="img/vukat1.png" alt="logo" style="height:40px; margin-right:8px;">
+                <span class="fw-bold fs-4">Lawify</span>
+            </a>
+
+            <!-- Toggle -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Menu -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+
+                    <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services">Service</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Team</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Pages</a></li>
+
+                    <!-- Search -->
+                    <li class="nav-item ms-lg-3">
+                        <div class="input-group input-group-sm" style="width:180px;">
+                            <input type="text" class="form-control" placeholder="Arayınız">
+                            <span class="input-group-text bg-white">
+                                <i class="fa fa-search"></i>
+                            </span>
+                        </div>
+                    </li>
+
+                    <!-- Button -->
+                    <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
+                        <a href="#" class="btn text-white px-4" style="background:#d2a679; border-radius:30px;">
+                            Get Appointment
+                        </a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HEADER / HERO -->
+    <header class="hero d-flex align-items-center position-relative">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <!-- SOL TARAF -->
+                <div class="col-lg-6 text-lg-start text-center">
+                    <h1 class="display-4 fw-bold">
+                        Adalet İçin Güçlü Savunma
+                    </h1>
+                    <p class="lead my-4">
+                        Hukuki süreçlerinizde profesyonel destek sunuyoruz.
+                    </p>
+
+                    <a href="#services" class="btn btn-warning btn-lg me-3">
+                        Hizmetlerimiz
+                    </a>
+                    <a href="#contact" class="btn btn-outline-light btn-lg">
+                        İletişime Geçin
+                    </a>
+                </div>
+
+                <!-- SAĞ TARAF (PNG LOGO / TERAZİ) -->
+                <div class="col-lg-6 d-none d-lg-flex justify-content-center">
+                    <img src="img/yeni görsel.jpeg" class="img-fluid opacity-75" style="max-width:480px;" alt="adalet">
+                </div>
+
+            </div>
+        </div>
+    </header>
+    
+
+    <!-- SERVICES -->
+    <section class="services-bg py-5" id="services">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-5">Hizmetlerimiz</h2>
+
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card shadow-sm p-4 text-center">
+                        <h4 class="fw-bold">Aile Hukuku</h4>
+                        <p>Boşanma, velayet ve nafaka davaları.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card shadow-sm p-4 text-center">
+                        <h4 class="fw-bold">Ceza Hukuku</h4>
+                        <p>Ceza davalarında güçlü savunma.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card shadow-sm p-4 text-center">
+                        <h4 class="fw-bold">İş Hukuku</h4>
+                        <p>İşçi ve işveren uyuşmazlıkları.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- ABOUT -->
+    <section class="container my-5">
+        <div class="row align-items-center">
+            <div class="col-md-7">
+                <img src="img/hukukukkkkkk.jpg" class="img-fluid rounded-3" alt="hukuk">
+            </div>
+
+            <div class="col-md-5">
+                <h3 class="fw-bold">Hukuki Süreçlerde Yanınızdayız </h3>
+                <p>
+                    
+                    Adalet, bir toplumun ayakta kalmasını sağlayan en temel değerlerden biridir ve bireyler arasındaki güven duygusunun temelini oluşturur. Adaletin olmadığı bir yerde hak arayışı yerini güç mücadelesine bırakır, bu da toplumsal düzenin bozulmasına neden olur.
+                     Her bireyin kanun önünde eşit kabul edilmesi, yalnızca yazılı kurallarla değil, bu kuralların vicdanla ve tarafsızlıkla uygulanmasıyla anlam kazanır.
+                      Gerçek adalet, yalnızca suçluyu cezalandırmak değil; aynı zamanda masumu korumak, hakkı zamanında ve eksiksiz bir şekilde teslim etmektir.
+                       Toplumda adalet duygusunun zedelenmesi, bireylerin devlete ve birbirlerine olan inancını sarsar. Bu nedenle adalet, sadece mahkeme salonlarında değil; eğitimde, yönetimde ve günlük yaşamın her alanında yaşatılması gereken evrensel bir ilkedir.Deneyimli kadromuzla müvekkillerimizin haklarını
+                    kararlılıkla savunuyoruz.“Adalet gücü bağımsız olmayan bir milletin, devlet halinde varlığı kabul olunamaz.”
+                    Adalet mülkün temelidir.
+                </p>
+            </div>
+        </div>
+    </section>
+    <!-- COUNTER SECTION -->
+    <section class="py-5" style="background-color:#f0ede9;">
+        <div class="container">
+            <div class="row text-center">
+
+                <div class="col-md-3 col-6 mb-4">
+                    <h2 class="fw-bold counter" data-target="250">60</h2>
+                    <p>Mutlu Müvekkil</p>
+                </div>
+
+                <div class="col-md-3 col-6 mb-4">
+                    <h2 class="fw-bold counter" data-target="120">250</h2>
+                    <p>Kazanılan Dava</p>
+                </div>
+
+                <div class="col-md-3 col-6 mb-4">
+                    <h2 class="fw-bold counter" data-target="15">17</h2>
+                    <p>Yıllık Deneyim</p>
+                </div>
+
+                <div class="col-md-3 col-6 mb-4">
+                    <h2 class="fw-bold counter" data-target="8">78</h2>
+                    <p>Uzman Avukat</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <section class="container my-5">
+  <div class="text-center mb-4">
+    <h6 class="text-muted">Case Studies</h6>
+    <h2>Our Case Portfolio</h2>
+  </div>
+
+  <div class="row g-4">
+    <!-- Kart 1 -->
+    <div class="col-md-4 col-sm-6">
+      <div class="card border-0 shadow">
+        <img src="img/topluluk6.jpeg" class="card-img-top rounded" alt="">
+      </div>
+    </div>
+
+    <!-- Kart 2 -->
+    <div class="col-md-4 col-sm-6">
+      <div class="card border-0 shadow">
+        <img src="img/topluluk 1.jpeg" class="card-img-top rounded" alt="">
+      </div>
+    </div>
+
+    <!-- Kart 3 -->
+    <div class="col-md-4 col-sm-6">
+      <div class="card border-0 shadow">
+        <img src="img/topluluk2.jpeg" class="card-img-top rounded" alt="">
+      </div>
+    </div>
+
+    <!-- Kart 4 -->
+    <div class="col-md-4 col-sm-6">
+      <div class="card border-0 shadow">
+        <img src="img/topluluk3.jpeg" class="card-img-top rounded" alt="">
+      </div>
+    </div>
+
+    <!-- Kart 5 -->
+    <div class="col-md-4 col-sm-6">
+      <div class="card border-0 shadow">
+        <img src="img/topluluk4.jpeg" class="card-img-top rounded" alt="">
+      </div>
+    </div>
+
+    <!-- Kart 6 -->
+    <div class="col-md-4 col-sm-6">
+      <div class="card border-0 shadow">
+        <img src="img/topluluk5.jpeg" class="card-img-top rounded" alt="">
+</div>
+    </div>
+  </div>
+</section>
+
+    <!-- TEAM / AVUKATLAR -->
+    <section class="py-5" style="background-color:#f5f1ec;" id="team">
+        <div class="container">
+
+            <h2 class="text-center fw-bold mb-5">Avukat Kadromuz</h2>
+
+            <div class="row g-4">
+
+                <!-- AVUKAT 1 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="card text-center shadow-sm h-100">
+                        <img src="img/erkek2.jpeg" class="card-img-top" alt="Avukat">
+                        <div class="card-body">
+                            <h5 class="fw-bold mb-1">Av. Ahmet Yılmaz</h5>
+                            <p class="text-muted mb-2">Ceza Hukuku</p>
+                            <p class="small">
+                                Ceza davalarında uzman, tecrübeli savunma.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- AVUKAT 2 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="card text-center shadow-sm h-100">
+                        <img src="img/kız2.jpeg" class="card-img-top" alt="Avukat">
+                        <div class="card-body">
+                            <h5 class="fw-bold mb-1">Av. Elif Demir</h5>
+                            <p class="text-muted mb-2">Aile Hukuku</p>
+                            <p class="small">
+                                Boşanma, velayet ve nafaka davaları.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- AVUKAT 3 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="card text-center shadow-sm h-100">
+                        <img src="img/erkek1.jpeg" class="card-img-top" alt="Avukat">
+                        <div class="card-body">
+                            <h5 class="fw-bold mb-1">Av. Mehmet Kaya</h5>
+                            <p class="text-muted mb-2">İş Hukuku</p>
+                            <p class="small">
+                                İşçi ve işveren uyuşmazlıklarında uzman.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- AVUKAT 4 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="card text-center shadow-sm h-100">
+                        <img src="img/kız1 (2).jpeg" class="card-img-top" alt="Avukat">
+                        <div class="card-body">
+                            <h5 class="fw-bold mb-1">Av. Zeynep Arslan</h5>
+                            <p class="text-muted mb-2">Ticaret Hukuku</p>
+                            <p class="small">
+                                Şirketler ve ticari davalar üzerine uzman.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Site</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- Navbar varsa buraya -->
+
+  <!-- 🔽 PRICING SECTION BURAYA -->
+  <section class="py-5">
+    <div class="container">
+
+      <div class="row mb-4">
+        <div class="col-12 text-center">
+          <h2>Pricing</h2>
+          <p class="text-muted">Planınızı seçin</p>
+        </div>
+      </div>
+
+      <div class="row">
+
+        <div class="col-12 col-md-4 mb-4">
+          <div class="card text-center h-100">
+            <div class="card-body">
+              <h5>Basic</h5>
+              <h2>₺499</h2>
+              <p>Aylık</p>
+              <button class="btn btn-outline-primary w-100">Satın Al</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-4 mb-4">
+          <div class="card text-center h-100 border-primary">
+            <div class="card-body">
+              <h5>Standard</h5>
+              <h2>₺999</h2>
+              <p>Aylık</p>
+              <button class="btn btn-primary w-100">Satın Al</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-4 mb-4">
+          <div class="card text-center h-100">
+            <div class="card-body">
+              <h5>Premium</h5>
+              <h2>₺1499</h2>
+              <p>Aylık</p>
+              <button class="btn btn-outline-primary w-100">Satın Al</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  
+  <!-- 🔼 PRICING SECTION BURAYA -->
+
+  <!-- Footer varsa buraya -->
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+
+
+
+    <!-- CONTACT -->
+    <section class="contact-bg py-5" id="contact">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-4">Bizimle İletişime Geçin</h2>
+
+            <div class="row justify-content-center">
+                <div class="col-md-6">
+                    <form class="card p-4 shadow">
+                        <input type="text" class="form-control mb-3" placeholder="Adınız">
+                        <input type="email" class="form-control mb-3" placeholder="Email">
+                        <textarea class="form-control mb-3" rows="4" placeholder="Mesajınız"></textarea>
+                        <button class="btn btn-dark w-100">Gönder</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
